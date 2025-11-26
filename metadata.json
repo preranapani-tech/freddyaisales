@@ -1,0 +1,5 @@
+{
+  "name": "Freddy AI Sales Companion",
+  "description": "An intelligent sales enablement tool for Freshworks, featuring competitive battlecards, value pillars, and a generative AI sales assistant powered by Gemini.",
+  "requestFramePermissions": []
+}
